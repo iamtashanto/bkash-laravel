@@ -1,0 +1,13 @@
+{
+  "name": "iamtashanto/bkash-laravel",
+  "description": "Laravel Bkash payment bridge integration",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+    "iamtashanto/bkash-php": "^0.1"
+  },
+  "autoload": { "psr-4": { "IamTaShanto\\BkashLaravel\\": "src/" } },
+  "extra": { "laravel": { "providers": ["IamTaShanto\\BkashLaravel\\PaymentServiceProvider"] } }
+}
